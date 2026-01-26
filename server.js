@@ -36,7 +36,9 @@ const cors = require("cors");
 const allowedOrigins = [
   "http://localhost:3000",
   "https://card-app-smoky.vercel.app",
+  "https://onlinecardappwebservice-uxa8.onrender.com"
   // "https://YOUR-frontend.onrender.com"
+  
 ];
 
 app.use(
